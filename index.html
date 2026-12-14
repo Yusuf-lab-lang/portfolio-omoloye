@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Abdul Yusuf Abraham Omoloye, étudiant en Informatique à l'Université Nangui Abrogoua. Sportif, je me débrouille en anglais.">
+  <meta name="theme-color" content="#0b1a30">
+  <title>Portfolio de Monsieur OMOLOYE ABDUL YUSUF ABRAHAM</title>
+
+  <!-- Petite icône d'onglet (émoji) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
+
+  <!-- Polices Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Indique au CSS que le JavaScript fonctionne (pour les animations d'apparition) -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ============================================================
+       BARRE DE NAVIGATION (fixe en haut)
+       ============================================================ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#accueil" class="logo" aria-label="Retour à l'accueil">Mon-Portfolio<span>.</span></a>
+
+      <button class="menu-btn" id="menu-btn" type="button"
+              aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#sport">Sport</a>
+        <a href="#formation">Formation</a>
+        <a href="#projets">Projets</a>
+        <!-- <a href="#experiences">Expériences</a> -->
+        <a href="#contact">Contact</a>
+        <!-- Bouton CV dans le menu -->
+        <a class="btn btn-nav" href="CV_Abdul Yusuf Abraham OMOLOYE.pdf" target="_blank" rel="noopener">📄 Mon CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============================================================
+         ACCUEIL (en-tête principal)
+         ============================================================ -->
+    <section class="hero" id="accueil">
+      <div class="hero-inner">
+
+        <div class="hero-texte">
+          <p class="salut">Bonjour, je suis</p>
+          <h1>OMOLOYE <span>ABDUL YUSUF ABRAHAM</span></h1>
+          <p class="titre">Étudiant en Sciences Fondamentales et Appliquées</p>
+          <p class="hero-phrase">Rigoureux et passionné par la logique et le code. Sportif dans l'âme, je me débrouille en anglais.</p>
+
+          <div class="hero-actions">
+            <!-- BOUTON CV : ouvre le CV dans un nouvel onglet -->
+            <a class="btn btn-primaire" href="CV_Abdul%20Yusuf%20Abraham%20OMOLOYE.pdf" target="_blank" rel="noopener">📄 Voir mon CV</a>
+            <!-- Même fichier, mais en téléchargement direct -->
+            <a class="btn btn-secondaire" href="CV_Abdul%20Yusuf%20Abraham%20OMOLOYE.pdf" download>⬇ Télécharger</a>
+            <!-- ✏️ À REMPLIR : remplace VOTRE-PROFIL par ton identifiant LinkedIn -->
+            <a class="btn btn-linkedin" href="https://www.linkedin.com/in/abdul-yusuf-abraham-omoloye-5baab4436/" target="_blank" rel="noopener">
+              <span class="icone-in" aria-hidden="true">in</span> LinkedIn
+            </a>
+          </div>
+
+          <ul class="chips" aria-label="En bref">
+            <li>🎓 Licence 3 – Informatique</li>
+            <li>📍 Abidjan</li>
+            <li>🗣️ Français · English . Espagnol</li>
+            <li>🏅 Sportif</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <div class="cadre">
+            <img src="images/photo.jpg" alt="Portrait de Abdul Yusuf Abraham Omoloye">
+          </div>
+          <span class="pastille pastille-sport">🏅 Sportif</span>
+          <span class="pastille pastille-en">EN · English</span>
+          <span class="pastille pastille-es">ES · Espagnol</span>
+          <span class="pastille pastille-informatique">💻 Informatique</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         À PROPOS
+         ============================================================ -->
+    <section id="apropos" class="section">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">01</span>
+          <h2>À propos</h2>
+        </div>
+
+        <div class="apropos-grille">
+          <div class="reveal">
+            <p class="intro">Étudiant en Informatique à l'Université Nangui Abrogoua,
+               rigoureux et passionné par la logique et le code. Motivé à apprendre
+               et à contribuer à des projets alliant analyse et développement.</p>
+
+            <p class="complement">Je me débrouille en anglais, ce qui m'aide à lire la documentation
+               technique et à suivre des tutoriels. Sportif, j'apporte aussi dans mes projets l'énergie,
+               la discipline et l'esprit d'équipe que je développe sur le terrain.</p>
+          </div>
+
+          <div class="carte reveal">
+            <h3>Qualités</h3>
+            <ul class="tags">
+              <li>Assiduité</li>
+              <li>Réactivité</li>
+              <li>Dynamisme</li>
+              <li>Travailleur</li>
+              <!-- ✏️ À REMPLIR : ajoute une qualité en copiant une ligne ci-dessous -->
+              <!-- <li>Ta qualité</li> -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         COMPÉTENCES
+         ============================================================ -->
+    <section id="competences" class="section">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">02</span>
+          <h2>Compétences</h2>
+        </div>
+
+        <div class="grille-competences">
+
+          <div class="carte reveal">
+            <h3>Logiciels</h3>
+            <ul class="tags">
+              <li>Word (intermédiaire)</li>
+              <li>Excel (intermédiaire)</li>
+              <li>PowerPoint (intermédiaire)</li>
+              <li>MATLAB (traitement du signal)</li>
+              <li>Logisim (électronique numérique)</li>
+              <li>Cisco Packet Tracer (réseau informatique)</li>
+            </ul>
+          </div>
+
+          <div class="carte reveal">
+            <h3>Langages</h3>
+            <ul class="tags">
+              <li>HTML <em>(en apprentissage)</em></li>
+              <li>CSS <em>(en apprentissage)</em></li>
+              <li>JavaScript <em>(en apprentissage)</em></li>
+              <li>Python & Django <em>(en apprentissage)</em></li>
+              <li>C (intermédiaire)</li>
+            </ul>
+          </div>
+
+          <div class="carte reveal">
+            <h3>Langues</h3>
+            <ul class="langues">
+              <!-- ✏️ À REMPLIR : change le nombre de points "plein" (de 1 à 5) pour ajuster ton niveau -->
+              <li>
+                <span class="nom-langue">Français</span>
+                <span class="niveau" role="img" aria-label="Niveau : 5 sur 5">
+                  <i class="plein"></i><i class="plein"></i><i class="plein"></i><i class="plein"></i><i class="plein"></i>
+                </span>
+              </li>
+              <li>
+                <span class="nom-langue">Anglais <small>je me débrouille</small></span>
+                <span class="niveau" role="img" aria-label="Niveau : 3 sur 5">
+                  <i class="plein"></i><i class="plein"></i><i class="plein"></i><i></i><i></i>
+                </span>
+              </li>
+              <li>
+                <span class="nom-langue">Espagnol <small>je suis débutant</small></span>
+                <span class="niveau" role="img" aria-label="Niveau : 1 sur 5">
+                  <i class="plein"></i><i class="plein"></i><i></i><i></i><i></i>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ✏️ À REMPLIR : d'autres compétences (soft skills, outils, etc.) 
+          <div class="a-remplir reveal">
+            <span class="etiquette-remplir">✏️ À compléter</span>
+            <h3>Autres compétences</h3>
+            <p>Travail en équipe, communication, outils (Git, VS Code…) : ajoute ici ce qui te correspond.</p>
+          </div>-->
+
+        </div>
+      </div>
+    </section>
+
+
+   <!-- ============================================================
+         SPORT & LOISIRS
+         ============================================================ -->
+    <section id="sport" class="section section-sombre">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">03</span>
+          <h2>Sportif dans l'âme</h2>
+        </div>
+
+        <p class="texte-sport reveal">Le sport fait partie de mon quotidien : il m'apprend la persévérance,
+           le travail d'équipe et la gestion de l'effort. Ce sont des valeurs que je retrouve dans mes études et dans mes projets.</p>
+
+        <div class="grille-sport">
+          <article class="carte-sport reveal">
+            <span class="emoji" aria-hidden="true">⚽</span>
+            <h3>Football</h3>
+            <p>Esprit d'équipe</p>
+          </article>
+          <article class="carte-sport reveal">
+            <span class="emoji" aria-hidden="true">🤸</span>
+            <h3>Gymnastique</h3>
+            <p>Souplesse et discipline</p>
+          </article>
+          <article class="carte-sport reveal">
+            <span class="emoji" aria-hidden="true">🏐</span>
+            <h3>Volleyball</h3>
+            <p>Coordination et collectif</p>
+          </article>
+        </div>
+
+        <h3 class="sous-titre-clair reveal">Autres loisirs</h3>
+        <ul class="tags tags-clairs reveal">
+          <li>📚 Lecture</li>
+          <li>🤝 Bénévolat</li>
+          <li>🎤 Slam</li>
+        </ul>
+
+        <!-- ✏️ À REMPLIR : tes clubs, tournois, résultats, niveau… (supprime ce bloc si tu n'en veux pas) 
+        <div class="a-remplir a-remplir-sombre reveal">
+          <span class="etiquette-remplir">✏️ À compléter</span>
+          <p>Ajoute ici tes clubs, tes tournois, tes résultats ou ton niveau dans chaque sport.</p>
+        </div>
+        -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         FORMATION
+         ============================================================ -->
+    <section id="formation" class="section">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">04</span>
+          <h2>Formation</h2>
+        </div>
+
+        <div class="frise">
+          <article class="etape reveal">
+            <p class="periode">Depuis septembre 2026 <span class="badge badge-vert">En cours</span></p>
+            <h3>Licence 3 – Informatique</h3>
+            <p class="lieu">Université Nangui Abrogoua</p>
+          </article>
+
+          <article class="etape reveal">
+            <p class="periode">2024 – 2026</p>
+            <h3>Licence 1 &amp; Licence 2 – Informatique</h3>
+            <p class="lieu">Université Nangui Abrogoua</p>
+          </article>
+
+          <article class="etape reveal">
+            <p class="periode">2023 – 2024</p>
+            <h3>Baccalauréat, série C</h3>
+            <p class="lieu">Lycée Moderne Alépé</p>
+          </article>
+
+          <article class="etape reveal">
+            <p class="periode">2019 – 2020</p>
+            <h3>Brevet d'Étude du Premier Cycle (BEPC)</h3>
+            <p class="lieu">Lycée Moderne Alépé</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROJETS
+         (le projet RetrouveDoc a été retiré)
+         ============================================================ -->
+    <section id="projets" class="section section-teinte">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">05</span>
+          <h2>Projets</h2>
+        </div>
+
+        <div class="grille-projets">
+          <article class="projet reveal">
+            <h3>Plateforme de gestion d'association</h3>
+            <p>Un site pour permettre aux membres d'une association, où qu'ils soient,
+               de gérer l'ensemble de leur association.</p>
+            <ul>
+              <li>Suivi des cotisations</li>
+              <li>Organisation des cérémonies</li>
+              <li>Une page personnelle pour chaque membre</li>
+            </ul>
+            <p class="statut">Statut : <span class="badge">En conception</span></p>
+          </article>
+
+          <!-- ✏️ À REMPLIR : un nouveau projet.
+               Copie ce bloc, remplace les textes, et supprime-le s'il ne sert pas. -->
+          <article class="projet reveal">
+             <h3>CommerLink – Plateforme commerciale et d'approvisionnement</h3>
+
+            <p>
+                 Une plateforme web permettant de mettre en relation les commerçants
+                 et leurs fournisseurs afin de faciliter les achats de marchandises
+                 sans avoir à se déplacer.
+            </p>
+
+            <ul>
+               <li>Mise en relation entre commerçants et fournisseurs</li>
+               <li>Consultation des produits et des prix</li>
+               <li>Passage des commandes en ligne</li>
+               <li>Service de livraison à la demande</li>
+               <li>Suivi et gestion des commandes</li>
+            </ul>
+
+            <p class="statut">
+                   Statut : <span class="badge">En conception</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    
+          
+
+
+    <!-- ============================================================
+         EXPÉRIENCES & CERTIFICATS (masqué pour l'instant)
+         Pour l'afficher : supprime la ligne "<--" ci-dessous et la ligne "--><!--" tout en bas de ce bloc.
+         ============================================================ -->
+    <!--
+    <section id="experiences" class="section section-teinte">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">06</span>
+          <h2>Expériences</h2>
+        </div>
+
+        <div class="grille-experiences">
+          <div class="a-remplir reveal">
+            <span class="etiquette-remplir">✏️ À compléter</span>
+            <h3>Expériences &amp; bénévolat</h3>
+            <p><strong>Intitulé du poste ou de la mission</strong><br>
+               Organisation · Période<br>
+               Une ou deux phrases sur ce que tu as fait et appris.</p>
+          </div>
+
+          <div class="a-remplir reveal">
+            <span class="etiquette-remplir">✏️ À compléter</span>
+            <h3>Certificats &amp; distinctions</h3>
+            <p><strong>Nom du certificat</strong><br>
+               Organisme · Année<br>
+               Par exemple : un cours en ligne, un test d'anglais, un tournoi sportif…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    -->
+
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section id="contact" class="section section-sombre">
+      <div class="conteneur">
+        <div class="entete-section reveal">
+          <span class="num">06</span>
+          <h2>Contact</h2>
+        </div>
+
+        <p class="texte-sport reveal">Une question, une opportunité, un projet ? N'hésitez pas à m'écrire ou à consulter mon CV.</p>
+
+        <ul class="contacts">
+          <li class="reveal">
+            <span class="etiquette">E-mail</span>
+            <a href="mailto:yusufomoloye504@gmail.com">yusufomoloye504@gmail.com</a>
+          </li>
+          <li class="reveal">
+            <span class="etiquette">Téléphone</span>
+            <span class="valeur">
+              <a href="tel:+2250140935993">+225 01 40 93 59 93</a><br>
+              <a href="tel:+2250596360006">+225 05 96 36 00 06</a>
+            </span>
+          </li>
+          <li class="reveal">
+            <span class="etiquette">LinkedIn</span>
+            <!-- ✏️ À REMPLIR : remplace VOTRE-PROFIL (ici et dans le texte du lien) -->
+            <a href="https://www.linkedin.com/in/abdul-yusuf-abraham-omoloye-5baab4436/" target="_blank" rel="noopener">linkedin.com/in/MON-PROFIL</a>
+          </li>
+          <li class="reveal">
+            <span class="etiquette">Ville</span>
+            <span class="valeur">Abidjan, Côte d'Ivoire</span>
+          </li>
+        </ul>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primaire" href="CV_Abdul%20Yusuf%20Abraham%20OMOLOYE.pdf" target="_blank" rel="noopener">📄 Voir mon CV</a>
+          <a class="btn btn-secondaire" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=yusufomoloye504@gmail.com&amp;su=Message%20depuis%20votre%20portfolio" target="_blank" rel="noopener">✉️ M'écrire</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="conteneur pied">
+      <p>&copy; 2026 OMOLOYE ABDUL YUSUF ABRAHAM</p>
+      <a href="#accueil">↑ Haut de page</a>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       PETIT SCRIPT : menu mobile, animations, lien actif du menu
+       ============================================================ -->
+  <script>
+    // 1. Menu mobile (bouton ☰)
+    const bouton = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    function fermerMenu() {
+      menu.classList.remove('ouvert');
+      bouton.setAttribute('aria-expanded', 'false');
+    }
+
+    bouton.addEventListener('click', () => {
+      const ouvert = menu.classList.toggle('ouvert');
+      bouton.setAttribute('aria-expanded', String(ouvert));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', fermerMenu));
+
+    // 2. Apparition en douceur des blocs quand on fait défiler la page
+    const aAfficher = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entrees) => {
+        entrees.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      aAfficher.forEach(el => obs.observe(el));
+    } else {
+      aAfficher.forEach(el => el.classList.add('visible'));
+    }
+
+    // 3. Met en couleur le lien du menu correspondant à la section visible
+    const liens = [...menu.querySelectorAll('a[href^="#"]')];
+    const sections = liens.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window) {
+      const obsMenu = new IntersectionObserver((entrees) => {
+        entrees.forEach(e => {
+          if (e.isIntersecting) {
+            liens.forEach(l => l.classList.toggle('actif', l.getAttribute('href') === '#' + e.target.id));
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(s => obsMenu.observe(s));
+    }
+  </script>
+
+</body>
+</html>
